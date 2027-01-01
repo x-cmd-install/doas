@@ -59,3 +59,15 @@
     - ricardsonwilliams+slackbuild@gmail.com
   categories:
     - system
+- repo: vaur
+  srcname: doas
+  binname: doas
+  visiblename: doas
+  version: "6.4"
+  origversion: 6.4-4
+  status: newest
+  summary: A port of OpenBSD's doas which runs on FreeBSD, Linux, NetBSD, illumos, macOS and MidnightBSD
+  maintainers:
+    - unbreakablemj@aur
+  licenses:
+    - BSD
